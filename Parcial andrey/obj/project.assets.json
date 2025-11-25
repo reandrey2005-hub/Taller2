@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Estudiante\\Documents\\Taller2\\ConsoleApp1\\ConsoleApp1.csproj",
-      "projectName": "ConsoleApp1",
-      "projectPath": "C:\\Users\\Estudiante\\Documents\\Taller2\\ConsoleApp1\\ConsoleApp1.csproj",
+      "projectUniqueName": "C:\\Users\\Estudiante\\Documents\\Taller2\\Parcial andrey\\Parcial andrey.csproj",
+      "projectName": "Parcial andrey",
+      "projectPath": "C:\\Users\\Estudiante\\Documents\\Taller2\\Parcial andrey\\Parcial andrey.csproj",
       "packagesPath": "C:\\Users\\Estudiante\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Estudiante\\Documents\\Taller2\\ConsoleApp1\\obj\\",
+      "outputPath": "C:\\Users\\Estudiante\\Documents\\Taller2\\Parcial andrey\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Estudiante\\AppData\\Roaming\\NuGet\\NuGet.Config"
